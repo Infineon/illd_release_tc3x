@@ -1,5 +1,7 @@
 # iLLD Release TC3x
 
+[API documentation](https://infineon.github.io/illd_release_tc3x/)
+
 ## Folder structure
 illd_release_tc3x contains the following folders and file
 * `doc`      : contains the TC3xx UM and iLLD Release note
@@ -28,7 +30,7 @@ To compile the iLLDs for the TC39xB device, add the following macros to the AppS
 When building the blinky example for other devices, update the Ifx_cfg.h file accordingly by adding the relevant device-specific macros.								  
 									  
 ## iLLD version info
-iLLD Release version	V1.22.0
+iLLD Release version	V1.23.0
 
 								   
 ## Revision History
