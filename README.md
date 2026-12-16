@@ -1,6 +1,5 @@
 # iLLD Release TC3x
 
-[API documentation](https://infineon.github.io/illd_release_tc3x/)
 
 ## Folder structure
 illd_release_tc3x contains the following folders and file
