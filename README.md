@@ -4,11 +4,12 @@
 
 ## Folder structure
 illd_release_tc3x contains the following folders and file
-* `doc`      : contains the TC3xx UM and iLLD Release note
-* `examples` : contains the BaseFramework for all the TC3xx devices and BlinkyLed example project
-* `exe`      : Contains the installer for the iLLD package
-* `src`      : contains the source code for TC3xx
-* `IFASLL202501`: contains the click license for TC3xx
+* `github`   : Contains the github workflow files.
+* `doc`      : Contains the doxygen files, README containing link to github IO documentation and iLLD Release notes.
+* `examples` : Contains the BaseFramework for all the TC3xx devices and BlinkyLed example project
+* `scripts`  : Contains the scripts for generating doxygen documentation.
+* `src`      : Contains the source code for TC3xx.
+* `IfxLicense`: Contains the click license for TC3xx.
 * `Readme.md`: Contains information about the folder structure, package usage and iLLD software
 			   release version.
 
@@ -37,3 +38,5 @@ iLLD Release version	V1.23.0
 For a summary of changes, please refer to Section 3.1 of the release notes in the doc folder.
 
 
+## API Documentaion
+The iLLD API reference is published as GitHub Pages: https://infineon.github.io/illd_release_tc3x/
