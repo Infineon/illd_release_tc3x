@@ -1,6 +1,5 @@
 # iLLD Release TC3x
 
-
 ## Folder structure
 illd_release_tc3x contains the following folders and file
 * `github`   : Contains the github workflow files.
