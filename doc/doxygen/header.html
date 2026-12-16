@@ -14,6 +14,25 @@
 <!--BEGIN COPY_CLIPBOARD-->
 <script type="text/javascript" src="$relpath^clipboard.js"></script>
 <!--END COPY_CLIPBOARD-->
+<script type="text/javascript">
+/* Pages built with the broken Doxygen >= 1.14 FULL_SIDEBAR layout stored an invalid tree width
+   ("NaN"), which keeps the navigation tree collapsed. Drop it so TREEVIEW_WIDTH applies again. */
+(function () {
+  var key = "doxygen_width";
+  function isInvalid(value) { return value !== null && !(parseInt(value, 10) > 0); }
+  try {
+    [window.localStorage, window.sessionStorage].forEach(function (store) {
+      if (isInvalid(store.getItem(key))) { store.removeItem(key); }
+    });
+  }
+  catch (e) {
+  }
+  var cookie = document.cookie.match(/(?:^|;\s*)doxygen_width=([^;]*)/);
+  if (cookie && isInvalid(cookie[1])) {
+    document.cookie = key + "=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/";
+  }
+}());
+</script>
 $treeview
 $search
 <script type="text/javascript" src="$relpath^version-selector.js" defer="defer"></script>

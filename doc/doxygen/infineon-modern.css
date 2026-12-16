@@ -250,7 +250,9 @@ body {
     background: var(--ifx-nav);
     border-right: 0;
     bottom: auto !important;
-    box-sizing: border-box;
+    /* navtree.js stores outerWidth minus the 6px splitter padding on every page load;
+       with border-box the stored tree width would shrink by 6px per page. */
+    box-sizing: content-box;
     left: 0 !important;
     overflow: hidden !important;
     padding: 0 6px 0 0 !important;
@@ -489,6 +491,27 @@ pre.fragment a.code:hover,
 pre.fragment a.codeRef:hover {
     color: var(--ifx-accent-deep) !important;
     text-decoration: underline;
+}
+
+/* Set directly: with HTML_COLORSTYLE = LIGHT, doxygen.css no longer uses the
+   --fragment-* variables overridden above. */
+span.lineno {
+    color: var(--ifx-muted);
+}
+
+span.lineno a,
+span.lineno a:visited {
+    color: var(--ifx-code-link);
+}
+
+span.lineno a:hover {
+    color: var(--ifx-accent-deep);
+}
+
+span.tt,
+span.fold.plus,
+span.fold.minus {
+    background-color: var(--ifx-color-base-white);
 }
 
 .contents code,
