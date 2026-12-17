@@ -22,13 +22,9 @@ HTML_EXTRA_FILES       = $(CFG_PATH)/common/images/infineon_logo.png \
 HTML_DYNAMIC_SECTIONS  = YES
 DISABLE_INDEX          = NO
 GENERATE_TREEVIEW      = YES
-# Keep the classic layout: title bar and menu on top (with the search box), navigation tree
-# on the left. Since Doxygen 1.14, FULL_SIDEBAR = YES also takes effect with
-# DISABLE_INDEX = NO and then expects HTML_HEADER to open the side-nav <div>.
-# doc/doxygen/header.html does not, so the search box is lost and the tree is stacked
-# above the page content.
+# Since Doxygen 1.14, FULL_SIDEBAR = YES expects HTML_HEADER to open the side-nav <div>; header.html does not.
 FULL_SIDEBAR           = NO
-# doc/doxygen/page-toc.js already renders the right-hand "On this page" panel.
+# page-toc.js already renders the right-hand "On this page" panel.
 PAGE_OUTLINE_PANEL     = NO
 TREEVIEW_WIDTH         = 320
 SEARCHENGINE           = YES

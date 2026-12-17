@@ -250,8 +250,7 @@ body {
     background: var(--ifx-nav);
     border-right: 0;
     bottom: auto !important;
-    /* navtree.js stores outerWidth minus the 6px splitter padding on every page load;
-       with border-box the stored tree width would shrink by 6px per page. */
+    /* navtree.js stores outerWidth minus the 6px splitter padding; border-box would shrink the tree on every page load. */
     box-sizing: content-box;
     left: 0 !important;
     overflow: hidden !important;
@@ -493,8 +492,7 @@ pre.fragment a.codeRef:hover {
     text-decoration: underline;
 }
 
-/* Set directly: with HTML_COLORSTYLE = LIGHT, doxygen.css no longer uses the
-   --fragment-* variables overridden above. */
+/* With HTML_COLORSTYLE = LIGHT, doxygen.css no longer uses the --fragment-* variables overridden above. */
 span.lineno {
     color: var(--ifx-muted);
 }
